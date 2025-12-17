@@ -1,0 +1,51 @@
+{
+  "common": {
+    "home": "الرئيسية",
+    "search": "بحث",
+    "portfolio": "المحفظة",
+    "profile": "الملف الشخصي",
+    "back": "رجوع",
+    "retry": "إعادة المحاولة",
+    "error": "خطأ"
+  },
+  "home": {
+    "name": "اسمك",
+    "title": "الرئيسية",
+    "welcome": "مرحبا",
+    "testTask": "مهمة تجريبية",
+    "loremIpsum": "لوريم إيبسوم",
+    "goToCall": "الذهاب إلى المكالمة",
+    "beforeYouStart": "قبل أن تبدأ",
+    "linkBankAccount": "ربط حسابك المصرفي",
+    "addFunds": "إضافة أموال إلى محفظتك",
+    "steps": "خطوتان",
+    "posts": "المنشورات",
+    "errorLoading": "خطأ في تحميل المنشورات",
+    "noPosts": "لم يتم العثور على منشورات"
+  },
+  "search": {
+    "title": "بحث",
+    "placeholder": "البحث عن المنتجات...",
+    "noResults": "لم يتم العثور على نتائج"
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "basic": "أساسي",
+    "other": "أخرى",
+    "language": "اللغة",
+    "logOut": "تسجيل الخروج"
+  },
+  "language": {
+    "title": "اللغة",
+    "english": "الإنجليزية",
+    "arabic": "العربية"
+  },
+  "post": {
+    "about": "حول",
+    "comments": "التعليقات",
+    "noComments": "لا توجد تعليقات بعد"
+  },
+  "portfolio": {
+    "title": "شاشة المحفظة"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "common": {
+    "home": "Home",
+    "search": "Search",
+    "portfolio": "Portfolio",
+    "profile": "Profile",
+    "back": "Back",
+    "retry": "Retry",
+    "error": "Error"
+  },
+  "home": {
+    "name": "Your name",
+    "title": "Home",
+    "welcome": "Welcome",
+    "testTask": "Test task",
+    "loremIpsum": "Lorem Ipsum",
+    "goToCall": "Go to call",
+    "beforeYouStart": "Before you start",
+    "linkBankAccount": "Link you Bank Account",
+    "addFunds": "Add funds to your wallet",
+    "steps": "2 steps",
+    "posts": "Posts",
+    "errorLoading": "Error loading posts",
+    "noPosts": "No posts found"
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Search Products...",
+    "noResults": "No results found"
+  },
+  "settings": {
+    "title": "Settings",
+    "basic": "Basic",
+    "other": "Other",
+    "language": "Language",
+    "logOut": "Log Out"
+  },
+  "language": {
+    "title": "Language",
+    "english": "English",
+    "arabic": "Arabic"
+  },
+  "post": {
+    "about": "About",
+    "comments": "Comments",
+    "noComments": "No comments yet"
+  },
+  "portfolio": {
+    "title": "Portfolio Screen"
+  }
+}
